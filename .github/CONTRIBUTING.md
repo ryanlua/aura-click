@@ -45,7 +45,7 @@ Resources to help you contribute to this project and learn more about Windows ap
 ## Rules
 
 * **Follow the pattern of what you already see in the code.**
-* Please follow as Modern C# of a style as you can and reference the [.NET Engineering Guidelines](https://github.com/dotnet/aspnetcore/wiki/Engineering-guidelines) as much as you possibly can.
+* Please follow as modern a C# of a style as you can and reference the [.NET Engineering Guidelines](https://github.com/dotnet/aspnetcore/wiki/Engineering-guidelines) as much as you possibly can.
 * Try to package new functionality/components into libraries that have nicely defined interfaces.
 * Package new functionality into classes or refactor existing functionality into a class as you extend the code.
 * When adding new classes/methods/changing existing code, add new unit tests or update the existing tests.
