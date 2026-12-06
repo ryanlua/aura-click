@@ -1,12 +1,12 @@
 # Privacy Policy
 
-**Effective date: April 14, 2025**
+**Effective date: December 6, 2026**
 
 By using our application, you hereby consent to our privacy policy and agree to its terms.
 
 ## Third Party Links
 
-Our application contains links to other third-party websites not owned or managed by us such as GitHub. This privacy policy applies to only our application. If you click a link to a third-party website, the privacy policy of that website will apply. We highly recommend that you read the privacy policies of other websites as they may be different from ours.
+Our application contains links to other third-party websites not owned or managed by us such as GitHub. This privacy policy applies only to our application. If you click a link to a third-party website, the privacy policy of that website will apply. We highly recommend that you read the privacy policies of other websites as they may be different from ours.
 
 ## Usage of Third-party Analytics Tools
 
