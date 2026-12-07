@@ -10,7 +10,7 @@ Learn how to configure your environment to develop this project. This assumes yo
 
 ### Using Visual Studio
 
-If you already have Visual Studio installed and have developer mode enabled, you may import the [`.vsconfig` installation configuration file](../.vsconfig).
+If you already have Visual Studio installed and have developer mode enabled, you may import the [`.vsconfig` installation configuration file](https://github.com/ryanlua/aura-click/blob/HEAD/.vsconfig).
 
 1. Open the Visual Studio Installer and close Visual Studio.
 1. On either the **Installed** tab or the **Available** tab, select **More** > **Import configuration** on the Visual Studio product card.
@@ -48,8 +48,7 @@ Resources to help you contribute to this project and learn more about Windows ap
 * Please follow as modern a C# style as you can and reference the [.NET Engineering Guidelines](https://github.com/dotnet/aspnetcore/wiki/Engineering-guidelines) as much as you possibly can.
 * Try to package new functionality/components into libraries that have nicely defined interfaces.
 * Package new functionality into classes or refactor existing functionality into a class as you extend the code.
-* When adding new classes/methods/changing existing code, add new unit tests or update the existing tests.
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the [GNU General Public License v3.0](../LICENSE).
+By contributing, you agree that your contributions will be licensed under the [GNU General Public License v3.0](https://github.com/ryanlua/aura-click/blob/HEAD/LICENSE).
