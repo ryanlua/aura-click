@@ -19,8 +19,8 @@ A modern, high-performance auto clicker for Windows. Automate mouse clicks with 
 
 <p align="center">
   <picture>
-    <source alt="Screenshot of Aura Click in dark theme" media="(prefers-color-scheme: dark)" width="512" srcset="assets/screenshot-dark.png">
-    <img alt="Screenshot of Aura Click in light theme" width="512" src="assets/screenshot-light.png">
+    <source media="(prefers-color-scheme: dark)" width="512" srcset="assets/screenshot-dark.png">
+    <img alt="Screenshot of Aura Click" width="512" src="assets/screenshot-light.png">
   </picture>
   <br>
   <br>
