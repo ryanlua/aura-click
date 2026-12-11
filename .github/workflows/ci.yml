@@ -20,13 +20,27 @@ jobs:
     - name: Setup WinApp CLI
       uses: microsoft/setup-WinAppCli@v0.3
 
-    - name: Create the app package
-      run: winapp pack AuraClick\AuraClick.csproj -c Release --arch x64 --arch arm64 --output AuraClick.msixbundle
+    - name: Create app packages
+      shell: pwsh
+      run: |
+        foreach ($arch in 'x64', 'arm64') {
+          New-Item -ItemType Directory -Force "packages\$arch" | Out-Null
+          winapp pack AuraClick\AuraClick.csproj -c Release --arch $arch --output "packages\$arch\AuraClick.msix"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+        }
 
-    - name: Upload MSIX package
+        New-Item -ItemType Directory -Force bundle-input | Out-Null
+        Copy-Item packages\x64\AuraClick.msix bundle-input\AuraClick_x64.msix
+        Copy-Item packages\arm64\AuraClick.msix bundle-input\AuraClick_arm64.msix
+        winapp tool makeappx bundle /d bundle-input /p AuraClick.msixbundle /o
+        if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+    - name: Upload MSIX packages
       uses: actions/upload-artifact@v7
       with:
         name: MSIX Package
-        path: AuraClick.msixbundle
+        path: |
+          packages/**/*.msix
+          AuraClick.msixbundle
         if-no-files-found: error
         archive: false

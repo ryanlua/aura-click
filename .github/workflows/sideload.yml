@@ -109,14 +109,17 @@ jobs:
       run: Invoke-WebRequest https://aka.ms/wingetcreate/latest -OutFile wingetcreate.exe
 
     - name: Submit to WinGet
+      shell: pwsh
       env:
         VERSION: ${{ needs.release.outputs.version }}
-        URL: https://github.com/${{ github.repository }}/releases/download/${{ needs.release.outputs.tag }}/${{ needs.release.outputs.asset }}
+        TAG: ${{ needs.release.outputs.tag }}
         WINGET_TOKEN: ${{ secrets.WINGET_TOKEN }}
       run: >
         .\wingetcreate.exe update $env:WINGET_IDENTIFIER
         --version $env:VERSION
-        --urls $env:URL
-        --release-notes-url "https://github.com/${{ github.repository }}/releases/tag/${{ needs.release.outputs.tag }}"
+        --urls
+        "https://github.com/${{ github.repository }}/releases/download/$env:TAG/AuraClick_$($env:VERSION)_x64.msix"
+        "https://github.com/${{ github.repository }}/releases/download/$env:TAG/AuraClick_$($env:VERSION)_arm64.msix"
+        --release-notes-url "https://github.com/${{ github.repository }}/releases/tag/$env:TAG"
         --submit
         --token $env:WINGET_TOKEN
