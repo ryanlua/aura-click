@@ -21,7 +21,7 @@ jobs:
       uses: microsoft/setup-WinAppCli@v0.3
 
     - name: Create the app package
-      run: winapp pack AuraClick\AuraClick.csproj -c Debug --arch x86 --arch x64 --arch arm64 --output AuraClick.msixbundle
+      run: winapp pack AuraClick\AuraClick.csproj -c Release --arch x64 --arch arm64 --output AuraClick.msixbundle
 
     - name: Upload MSIX package
       uses: actions/upload-artifact@v7
