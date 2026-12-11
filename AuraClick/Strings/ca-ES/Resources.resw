@@ -313,6 +313,34 @@
     <value>Desa</value>
     <comment>Displayed on the button to save the shortcut content dialog</comment>
   </data>
+  <data name="SettingsCardResetTips.Header" xml:space="preserve">
+    <value>Restableix els consells</value>
+    <comment>Title of Reset tips settings card</comment>
+  </data>
+  <data name="SettingsCardResetTips.Description" xml:space="preserve">
+    <value>Mostra de nou els consells descartats</value>
+    <comment>Description of Reset tips settings card</comment>
+  </data>
+  <data name="ButtonResetTips.Content" xml:space="preserve">
+    <value>Restableix</value>
+    <comment>Displayed on the button to reset dismissed tips on the Behavior panel</comment>
+  </data>
+  <data name="StartButtonTeachingTip.Title" xml:space="preserve">
+    <value>Inicia i atura l'autoclicador</value>
+    <comment>Title of the teaching tip pointing at the Start button</comment>
+  </data>
+  <data name="TextBlockStopKeyPress.Text" xml:space="preserve">
+    <value>Prem</value>
+    <comment>Text shown before the End key visual in the Start button teaching tip and the Hotkey shortcut content dialog</comment>
+  </data>
+  <data name="TextBlockStopKeyTeachingTip.Text" xml:space="preserve">
+    <value>o la tecla d'accés ràpid establerta per aturar</value>
+    <comment>Text shown after the End key visual in the Start button teaching tip</comment>
+  </data>
+  <data name="TextBlockStopKeyDialog.Text" xml:space="preserve">
+    <value>per aturar l'autoclicador en qualsevol moment</value>
+    <comment>Text shown after the End key visual in the Hotkey shortcut content dialog</comment>
+  </data>
   <data name="SettingsExpanderAutomaticMinimize.Description" xml:space="preserve">
     <value>Minimitza la finestra de l'aplicació durant els clics</value>
     <comment>Description of Automatic minimize expander</comment>

@@ -6,21 +6,21 @@
 
 <div align="center">
 
-  [![CI](https://github.com/ryanlua/auraclick/actions/workflows/ci.yml/badge.svg)](https://github.com/ryanlua/auraclick/actions/workflows/ci.yml)
+  [![CI](https://github.com/ryanlua/aura-click/actions/workflows/ci.yml/badge.svg)](https://github.com/ryanlua/aura-click/actions/workflows/ci.yml)
   [![Crowdin](https://badges.crowdin.net/auraclick/localized.svg)](https://crowdin.com/project/auraclick)
   [![Discord](https://discord.com/api/guilds/1439913117067907094/widget.png)](https://discord.gg/VVSxKCCQ5D)
 
 </div>
 
 > [!IMPORTANT]
-> This app is currently in public preview. Share your feedback by creating a new [issue](https://github.com/ryanlua/auraclick/issues).
+> This app is currently in public preview. Share your feedback by creating a new [issue](https://github.com/ryanlua/aura-click/issues).
 
 A modern, high-performance auto clicker for Windows. Automate mouse clicks with a hotkey and customize click intervals, click types, and more.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" width="512" srcset="assets/screenshot-dark.png">
-    <img width="512" src="assets/screenshot-light.png">
+    <img alt="Screenshot of Aura Click" width="512" src="assets/screenshot-light.png">
   </picture>
   <br>
   <br>
@@ -42,13 +42,13 @@ You can install Aura Click from the [Microsoft Store's Aura Click page](https://
 
 To install Aura Click using the [Windows Package Manager](https://learn.microsoft.com/en-us/windows/package-manager/winget/), it's as simple as running the following command from the command line / PowerShell:
 
-```ps1
-winget install --id RyanLuu.AuraClick --source winget
+```powershell
+winget install 9NTVRZD0MF7F -s msstore
 ```
 
 ### GitHub Releases
 
-To install Aura Click from [GitHub Releases](https://github.com/ryanlua/auraclick/releases), download and open the latest `AuraClick.appinstaller` file and follow the installation prompts.
+To install Aura Click from [GitHub Releases](https://github.com/ryanlua/aura-click/releases), download and open the latest `AuraClick.appinstaller` file and follow the installation prompts.
 
 ### SourceForge
 
@@ -66,7 +66,7 @@ Help us translate into more languages! Join our [Crowdin project](https://crowdi
 
 We welcome contributions from everyone. Before contributing, read the [contribution guidelines](.github/CONTRIBUTING.md).
 
-When you're ready, [make your first contribution](https://github.com/ryanlua/auraclick/contribute) to this repository by tackling an issue.
+When you're ready, [make your first contribution](https://github.com/ryanlua/aura-click/contribute) to this repository by tackling an issue.
 
 ## 💖 Sponsors
 
@@ -74,7 +74,7 @@ Help support this app by [sponsoring us](https://github.com/sponsors/ryanlua) to
 
 ## 🪪 License
 
-Aura Click is released under the [GNU General Public License v3.0](COPYING.md).
+Aura Click is released under the [GNU General Public License v3.0](LICENSE).
 
 > Copyright © 2026 Ryan Luu
 >
