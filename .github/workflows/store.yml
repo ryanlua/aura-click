@@ -20,7 +20,7 @@ jobs:
       uses: microsoft/setup-WinAppCli@v0.3
 
     - name: Create Store package
-      run: winapp pack AuraClick\AuraClick.csproj --arch x86 --arch x64 --arch arm64 --output AuraClick.msixbundle
+      run: winapp pack AuraClick\AuraClick.csproj --arch x64 --arch arm64 --output AuraClick.msixbundle
 
     - name: Upload Store package
       uses: actions/upload-artifact@v7
