@@ -27,7 +27,7 @@ A modern, high-performance auto clicker for Windows. Automate mouse clicks with 
   <a href="https://apps.microsoft.com/detail/9NTVRZD0MF7F?referrer=appbadge&mode=full">
     <picture>
       <source media="(prefers-color-scheme: dark)" width="256" srcset="https://get.microsoft.com/images/en-us%20light.svg">
-      <img width="256" src="https://get.microsoft.com/images/en-us%20dark.svg">
+      <img alt="Download from Microsoft Store" width="256" src="https://get.microsoft.com/images/en-us%20dark.svg">
     </picture>
   </a>
 </p>
@@ -40,7 +40,7 @@ You can install Aura Click from the [Microsoft Store's Aura Click page](https://
 
 ### WinGet
 
-To install Aura Click using the [Windows Package Manager](https://learn.microsoft.com/en-us/windows/package-manager/winget/), it's as simple as running the following command from the command line / PowerShell:
+To install Aura Click using the [Windows Package Manager](https://learn.microsoft.com/en-us/windows/package-manager/winget/), it's as simple as running the following command from the command line or PowerShell:
 
 ```powershell
 winget install 9NTVRZD0MF7F -s msstore
@@ -52,7 +52,7 @@ To install Aura Click from [GitHub Releases](https://github.com/ryanlua/aura-cli
 
 ### SourceForge
 
-Visit the [Aura Click SourceForge page](https://sourceforge.net/projects/auraclick/), select **Download**. Once downloaded, open the executable file and follow the installation prompts.
+Visit the [Aura Click SourceForge page](https://sourceforge.net/projects/auraclick/) and select **Download**. Once downloaded, open the executable file and follow the installation prompts.
 
 ## 💬 Discord Server
 
@@ -70,7 +70,7 @@ When you're ready, [make your first contribution](https://github.com/ryanlua/aur
 
 ## 💖 Sponsors
 
-Help support this app by [sponsoring us](https://github.com/sponsors/ryanlua) to support its development and future updates.
+Help support this app by [sponsoring](https://github.com/sponsors/ryanlua) its development and future updates
 
 ## 🪪 License
 
