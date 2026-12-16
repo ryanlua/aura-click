@@ -70,7 +70,7 @@ When you're ready, [make your first contribution](https://github.com/ryanlua/aur
 
 ## 💖 Sponsors
 
-Help support this app by [sponsoring](https://github.com/sponsors/ryanlua) its development and future updates
+Help support this app by [sponsoring](https://github.com/sponsors/ryanlua) its development and future updates.
 
 ## 🪪 License
 
